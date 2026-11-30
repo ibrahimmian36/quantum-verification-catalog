@@ -11,8 +11,8 @@ A foundational verification framework for quantum programs: a quantum Hoare logi
 - **Paper**: CoqQ: Foundational Verification of Quantum Programs, POPL 2023, [DOI 10.1145/3571222](https://doi.org/10.1145/3571222), [arXiv:2207.11350](https://arxiv.org/abs/2207.11350)
 - **Authors**: Li Zhou, Gilles Barthe, Pierre-Yves Strub, Junyi Liu, Mingsheng Ying
 - **Licence**: MIT (LICENSE file read 2026-08-18)
-- **Stars**: 30
-- **Last commit**: 2026-11-15
+- **Stars**: 31
+- **Last commit**: 2026-11-24
 - **Activity**: active
 - **Build result**: not-attempted
 - **Build note**: declared dependencies could not be resolved in this environment

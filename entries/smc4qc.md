@@ -12,8 +12,8 @@ Symbolic model checking of quantum circuits in Maude with Dirac-notation symboli
 - **Authors**: Canh Minh Do, Kazuhiro Ogata
 - **Licence**: no LICENSE file found (checked 2026-08-18)
 - **Stars**: 0
-- **Last commit**: 2024-03-06
-- **Activity**: dormant
+- **Last commit**: 2026-11-24
+- **Activity**: active
 - **Build result**: not-attempted
 - **Build note**: no recognized build system
 - **Discovered via**: venue sweep 2026-08-18

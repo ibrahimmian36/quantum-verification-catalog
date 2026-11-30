@@ -11,7 +11,7 @@ A Coq library of linear algebra, complex numbers, and matrix infrastructure used
 - **Paper**: QuantumLib: A Library for Quantum Computing in Coq, Coq Workshop 2022
 - **Authors**: Jacob Zweifler, Kesha Hietala, Robert Rand, and contributors
 - **Licence**: nonstandard licence in LICENSE (read 2026-08-18; see file)
-- **Stars**: 41
+- **Stars**: 42
 - **Last commit**: 2026-04-03
 - **Activity**: active
 - **Build result**: yes

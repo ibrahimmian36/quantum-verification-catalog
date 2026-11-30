@@ -11,7 +11,7 @@ A quantum Hoare logic and quantum program verification tool in Lean 4.
 - **Paper**: unknown
 - **Authors**: Alex Greig, Hang Li, Trung Nghia Le, Imasha Fernando
 - **Licence**: Apache-2.0 (LICENSE file read 2026-08-18)
-- **Stars**: 2
+- **Stars**: 3
 - **Last commit**: 2025-08-17
 - **Activity**: active
 - **Build result**: not-attempted

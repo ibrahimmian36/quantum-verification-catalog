@@ -80,7 +80,7 @@ related resources — so that "missing" is distinguishable from "not found".
 |---|---|---|---|---|---|---|
 | [2ControlVerification](entries/2controlverification.md) | verifier | circuits, mathematics | 2025-04-05 | did not build | — | A Coq proof verification of the paper 'Optimal Implementation of Quantum Gates with Two Controls'. |
 | [CatQM](entries/catqm.md) | library | mathematics | 2021-06-29 | not attempted | — | A Coq formalization of categorical quantum mechanics in the style of Abramsky and Coecke. |
-| [CoqQ](entries/coqq.md) | verifier | program semantics | 2026-11-15 | not attempted | [arXiv:2207.11350](https://arxiv.org/abs/2207.11350) | A foundational verification framework for quantum programs: a quantum Hoare logic proved sound against a denotational semantics built on MathComp, with case studies including HHL, Grover, QPE, and hidden subgroup. |
+| [CoqQ](entries/coqq.md) | verifier | program semantics | 2026-11-24 | not attempted | [arXiv:2207.11350](https://arxiv.org/abs/2207.11350) | A foundational verification framework for quantum programs: a quantum Hoare logic proved sound against a denotational semantics built on MathComp, with case studies including HHL, Grover, QPE, and hidden subgroup. |
 | [CoqQLR](entries/coqqlr.md) | verifier | program semantics | 2026-08-01 | not attempted | [arXiv:2308.04741](https://arxiv.org/abs/2308.04741) | A Coq formalization of a Hoare logic for local reasoning about classical-quantum programs, with verified examples including Shor's algorithm, HHL, and order finding. |
 | [DiracRepr](entries/diracrepr.md) | verifier | program semantics | 2021-05-06 | not attempted | — | A Coq formalization of a simple quantum imperative language with a Hoare-style logic. |
 | [GottesmanTypes](entries/gottesmantypes.md) | library | program semantics | 2020-09-11 | builds | — | A Coq development of Gottesman/Heisenberg-representation types for stabilizer quantum programs. |
@@ -98,7 +98,7 @@ related resources — so that "missing" is distinguishable from "not found".
 | [QWIRE](entries/qwire.md) | language | program semantics, circuits | 2025-05-11 | not attempted | [arXiv:1803.00699](https://arxiv.org/abs/1803.00699) | A linear-typed quantum circuit language embedded in Coq with a density-matrix denotational semantics for verifying quantum circuits. |
 | [Selinger](entries/selinger-gate.md) | verifier | mathematics | 2026-10-27 | builds | — | A Rocq formalisation of a Selinger proof about quantum gates. |
 | [SQIR](entries/sqir.md) | language | program semantics, circuits | 2026-04-02 | builds | [arXiv:2010.01240](https://arxiv.org/abs/2010.01240) | A small quantum intermediate representation deeply embedded in Coq, with semantics used to prove quantum programs (Grover, QPE, GHZ, teleportation) correct. |
-| [TensorRocq](entries/tensorrocq.md) | library | mathematics | 2026-10-26 | not attempted | — | A small tensor library for working with diagrammatic calculi within Rocq. |
+| [TensorRocq](entries/tensorrocq.md) | library | mathematics | 2026-11-25 | not attempted | — | A small tensor library for working with diagrammatic calculi within Rocq. |
 | [Vectorial lambda-calculus Coq proofs](entries/vectorial-coq.md) | verifier | program semantics, mathematics | — | not attempted | see entry | Coq formalizations of metatheory for the vectorial and algebraic-linear lambda-calculi, quantum-motivated calculi in the Arrighi-Diaz-Caro-Valiron line. |
 | [Veri-QEC](entries/veri-qec.md) | verifier | error correction | 2025-05-30 | not attempted | [arXiv:2504.07732](https://arxiv.org/abs/2504.07732) | A tool for formal verification of quantum error-correcting programs: a program logic formalized in Coq on top of CoqQ, paired with a Python/SMT automated verifier for fault-tolerant scenarios. |
 | [ViCAR](entries/vicar.md) | library | mathematics | 2024-10-09 | builds | — | A Coq library for category theory used as categorical infrastructure by VyZX. |
@@ -112,7 +112,7 @@ related resources — so that "missing" is distinguishable from "not found".
 | Name | Role | Verifies | Last activity | Build | Paper | Description |
 |---|---|---|---|---|---|---|
 | [Abramsky_Coecke_Lean](entries/abramsky-coecke-lean.md) | library | mathematics, protocols | 2026-07-19 | not attempted | — | A Lean 4 formalization toward categorical quantum protocols (teleportation), after Abramsky and Coecke 2004. |
-| [Categorical-Quantum-Mechanics](entries/categorical-quantum-mechanics.md) | library | mathematics | 2026-11-23 | not attempted | — | An early-stage Lean 4 formalization of categorical quantum mechanics: dagger categories with projections, isometries, and unitaries, and standard gates proved unitary. |
+| [Categorical-Quantum-Mechanics](entries/categorical-quantum-mechanics.md) | library | mathematics | 2026-11-30 | not attempted | — | An early-stage Lean 4 formalization of categorical quantum mechanics: dagger categories with projections, isometries, and unitaries, and standard gates proved unitary. |
 | [kscert](entries/kscert.md) | verifier | mathematics | 2026-07-24 | builds | [arXiv:2607.26413](https://arxiv.org/abs/2607.26413) | Kernel-checked Lean 4 certificates for a Kochen-Specker vector system in R^3 with 24 vectors. |
 | [lean-czx](entries/lean-czx.md) | verifier | mathematics | 2026-07-19 | not attempted | — | A Lean 4 formalization of the completeness of the ZX-calculus for finite-dimensional Hilbert spaces. |
 | [Lean-QEC](entries/lean-qec.md) | library | error correction | 2026-11-17 | not attempted | [arXiv:2605.16523](https://arxiv.org/abs/2605.16523) | A Lean 4 formalization of quantum error correction. |
@@ -122,7 +122,7 @@ related resources — so that "missing" is distinguishable from "not found".
 | [lean4game-quantum](entries/lean4game-quantum.md) | library | mathematics, protocols | 2026-08-07 | not attempted | — | An educational Lean 4 game whose levels formalize superposition, measurement probabilities, and mutually unbiased bases, culminating in a verified idealized model of the BB84 protocol. |
 | [LeanQEC](entries/leanqec-yezhuoyang.md) | verifier | error correction | 2026-07-04 | not attempted | — | A Lean development proving properties of quantum error correction codes. |
 | [LeanQuantum](entries/leanquantum.md) | library | mathematics, circuits | 2026-07-14 | builds | — | A quantum computing library in Lean 4 from the inQWIRE group. |
-| [Physlib](entries/physlib.md) | library | mathematics | 2026-11-23 | not attempted | — | A Lean 4 physics library whose QuantumInfo module formalizes quantum information theory; formed by merging PhysLean with Lean-QuantumInfo. |
+| [Physlib](entries/physlib.md) | library | mathematics | 2026-11-30 | not attempted | — | A Lean 4 physics library whose QuantumInfo module formalizes quantum information theory; formed by merging PhysLean with Lean-QuantumInfo. |
 | [Project_qec_lean](entries/project-qec-lean.md) | verifier | error correction, mathematics | 2026-02-12 | not attempted | — | A formal verification of the CSS code-chain complex correspondence over F2, in Lean 4 with Mathlib. |
 | [QECLean](entries/qeclean.md) | library | error correction | 2026-11-19 | not attempted | — | A formalization project on quantum error correction in Lean. |
 | [QHilbert](entries/qhilbert.md) | library | mathematics | 2026-04-14 | not attempted | — | A Lean 4 formalization over Mathlib of Hilbert-space foundations for quantum computing: qubit states, standard gates, density operators, tensor products, and partial trace. |
@@ -170,7 +170,7 @@ related resources — so that "missing" is distinguishable from "not found".
 
 | Name | Role | Verifies | Last activity | Build | Paper | Description |
 |---|---|---|---|---|---|---|
-| [Quantum circuit interpreter (ACL2)](entries/acl2-quantum-circuits.md) | verifier | circuits | 2026-11-21 | not attempted | [arXiv:1304.7860](https://arxiv.org/abs/1304.7860) | An ACL2(r) interpreter for quantum-circuit netlists with states as vectors and gates as unitaries, including a proof of correctness of the quantum teleportation circuit. |
+| [Quantum circuit interpreter (ACL2)](entries/acl2-quantum-circuits.md) | verifier | circuits | 2026-11-30 | not attempted | [arXiv:1304.7860](https://arxiv.org/abs/1304.7860) | An ACL2(r) interpreter for quantum-circuit netlists with states as vectors and gates as unitaries, including a proof of correctness of the quantum teleportation circuit. |
 
 ### other (Agda)
 
@@ -217,7 +217,7 @@ related resources — so that "missing" is distinguishable from "not found".
 
 | Name | Role | Verifies | Last activity | Build | Paper | Description |
 |---|---|---|---|---|---|---|
-| [MQT QCEC](entries/mqt-qcec.md) | model-checker | circuits, compiler passes | 2026-11-23 | builds | [DOI](https://doi.org/10.1109/TCAD.2020.3032630) | An equivalence checker for quantum circuits combining decision-diagram and ZX-calculus techniques, used to verify compilation results including Qiskit flows. |
+| [MQT QCEC](entries/mqt-qcec.md) | model-checker | circuits, compiler passes | 2026-11-30 | builds | [DOI](https://doi.org/10.1109/TCAD.2020.3032630) | An equivalence checker for quantum circuits combining decision-diagram and ZX-calculus techniques, used to verify compilation results including Qiskit flows. |
 
 ### other (decision diagrams)
 
@@ -279,7 +279,7 @@ related resources — so that "missing" is distinguishable from "not found".
 | Name | Role | Verifies | Last activity | Build | Paper | Description |
 |---|---|---|---|---|---|---|
 | [cdql](entries/cdql.md) | model-checker | protocols | 2024-01-29 | not attempted | — | An automated tool for quantum protocol verification using concurrent dynamic quantum logic, built on the Maude rewriting-logic system. |
-| [smc4qc](entries/smc4qc.md) | model-checker | circuits, protocols | 2024-03-06 | not attempted | see entry | Symbolic model checking of quantum circuits in Maude with Dirac-notation symbolic states, checking teleportation, superdense coding, secret sharing, entanglement swapping, and network coding. |
+| [smc4qc](entries/smc4qc.md) | model-checker | circuits, protocols | 2026-11-24 | not attempted | see entry | Symbolic model checking of quantum circuits in Maude with Dirac-notation symbolic states, checking teleportation, superdense coding, secret sharing, entanglement swapping, and network coding. |
 
 ### other (numerical quantum Hoare logic)
 
@@ -291,7 +291,7 @@ related resources — so that "missing" is distinguishable from "not found".
 
 | Name | Role | Verifies | Last activity | Build | Paper | Description |
 |---|---|---|---|---|---|---|
-| [Feynman](entries/feynman.md) | verifier | circuits | 2026-11-21 | not attempted | [arXiv:1805.06908](https://arxiv.org/abs/1805.06908) | A Haskell toolkit for quantum circuit analysis based on the sum-over-paths representation, supporting functional verification, equivalence checking, and optimization. |
+| [Feynman](entries/feynman.md) | verifier | circuits | 2026-11-29 | not attempted | [arXiv:1805.06908](https://arxiv.org/abs/1805.06908) | A Haskell toolkit for quantum circuit analysis based on the sum-over-paths representation, supporting functional verification, equivalence checking, and optimization. |
 
 ### other (polynomial identity testing)
 
@@ -316,7 +316,7 @@ related resources — so that "missing" is distinguishable from "not found".
 | Name | Role | Verifies | Last activity | Build | Paper | Description |
 |---|---|---|---|---|---|---|
 | [Cartesian-array theory for quantum circuits (Princess)](entries/princess-cartesian-arrays.md) | verifier | circuits | — | not attempted | see entry | An SMT theory of Cartesian arrays, implemented in the Princess solver, that encodes quantum gate semantics for verifying circuit correctness. |
-| [Quartz](entries/quartz.md) | compiler | compiler passes | 2026-11-01 | not attempted | [DOI](https://doi.org/10.1145/3519939.3523433) | A quantum circuit superoptimizer that automatically generates and formally verifies circuit transformations with an SMT solver. |
+| [Quartz](entries/quartz.md) | compiler | compiler passes | 2026-11-26 | not attempted | [DOI](https://doi.org/10.1145/3519939.3523433) | A quantum circuit superoptimizer that automatically generates and formally verifies circuit transformations with an SMT solver. |
 | [SilVer](entries/silver.md) | verifier | program semantics | 2025-09-23 | builds | [arXiv:2406.03119](https://arxiv.org/abs/2406.03119) | An automated tool for verifying Silq programs against specifications written in the companion silspeq language, using SMT solvers. |
 | [symQV](entries/symqv.md) | verifier | circuits, program semantics | 2022-12-06 | not attempted | [arXiv:2212.02267](https://arxiv.org/abs/2212.02267) | A tool for automated symbolic verification of quantum programs against first-order specifications, via an SMT encoding of a symbolic quantum program model. |
 
@@ -336,7 +336,7 @@ related resources — so that "missing" is distinguishable from "not found".
 
 | Name | Role | Verifies | Last activity | Build | Paper | Description |
 |---|---|---|---|---|---|---|
-| [AutoQ](entries/autoq.md) | model-checker | circuits, program semantics | 2026-11-19 | not attempted | [arXiv:2411.09121](https://arxiv.org/abs/2411.09121) | An automata-based quantum circuit verifier using Hoare-style pre- and post-conditions represented as tree automata; version 2.0 extends to quantum programs with measurement, branching, and loop invariants. |
+| [AutoQ](entries/autoq.md) | model-checker | circuits, program semantics | 2026-11-30 | not attempted | [arXiv:2411.09121](https://arxiv.org/abs/2411.09121) | An automata-based quantum circuit verifier using Hoare-style pre- and post-conditions represented as tree automata; version 2.0 extends to quantum programs with measurement, branching, and loop invariants. |
 
 ### other (weighted model counting)
 
@@ -354,4 +354,4 @@ related resources — so that "missing" is distinguishable from "not found".
 
 | Name | Role | Verifies | Last activity | Build | Paper | Description |
 |---|---|---|---|---|---|---|
-| [PyZX](entries/pyzx.md) | verifier | circuits | 2026-11-23 | builds | [arXiv:1904.04735](https://arxiv.org/abs/1904.04735) | A Python library for quantum circuit rewriting and optimisation using the ZX-calculus, including equivalence checking by diagram rewriting. |
+| [PyZX](entries/pyzx.md) | verifier | circuits | 2026-11-30 | builds | [arXiv:1904.04735](https://arxiv.org/abs/1904.04735) | A Python library for quantum circuit rewriting and optimisation using the ZX-calculus, including equivalence checking by diagram rewriting. |

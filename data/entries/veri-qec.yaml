@@ -12,7 +12,7 @@ authors: Chester Huang, Li Zhou, Wang Fang, Yuxuan Zhao, Mingsheng Ying (per pap
 licence: no LICENSE file found (checked 2026-08-18)
 stars: 9
 last_commit: '2025-05-30'
-status: active
+status: dormant
 builds: not-attempted
 build_date: '2026-08-18'
 toolchain: coq The Coq Proof Assistant, version 8.19.2 via opam

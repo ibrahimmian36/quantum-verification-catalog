@@ -13,7 +13,7 @@ A tool for formal verification of quantum error-correcting programs: a program l
 - **Licence**: no LICENSE file found (checked 2026-08-18)
 - **Stars**: 9
 - **Last commit**: 2025-05-30
-- **Activity**: active
+- **Activity**: dormant
 - **Build result**: not-attempted
 - **Build note**: declared dependencies could not be resolved in this environment
 - **Discovered via**: seed-list; PLDI; quantumpl-bib

@@ -12,7 +12,7 @@ A quantum circuit superoptimizer that automatically generates and formally verif
 - **Authors**: Mingkuan Xu, Zikun Li, Oded Padon, Sina Lin, Jessica Pointing, Auguste Hirth, Henry Ma, Jens Palsberg, Alex Aiken, Umut A. Acar, Zhihao Jia
 - **Licence**: Apache-2.0 (LICENSE file read 2026-08-18)
 - **Stars**: 94
-- **Last commit**: 2026-11-01
+- **Last commit**: 2026-11-26
 - **Activity**: active
 - **Build result**: not-attempted
 - **Build note**: a required library was not installed in this environment

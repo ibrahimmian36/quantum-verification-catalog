@@ -8,7 +8,7 @@ description: A quantum Hoare logic and quantum program verification tool in Lean
 paper: unknown
 authors: Alex Greig, Hang Li, Trung Nghia Le, Imasha Fernando
 licence: Apache-2.0 (LICENSE file read 2026-08-18)
-stars: 2
+stars: 3
 last_commit: '2025-08-17'
 status: active
 builds: not-attempted

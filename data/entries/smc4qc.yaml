@@ -11,8 +11,8 @@ paper: Symbolic model checking quantum circuits in Maude, PeerJ Computer Science
 authors: Canh Minh Do, Kazuhiro Ogata
 licence: no LICENSE file found (checked 2026-08-18)
 stars: 0
-last_commit: '2024-03-06'
-status: dormant
+last_commit: '2026-11-24'
+status: active
 builds: not-attempted
 build_date: '2026-08-19'
 toolchain: null
