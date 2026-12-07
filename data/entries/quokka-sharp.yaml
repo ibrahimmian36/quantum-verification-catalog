@@ -11,7 +11,7 @@ paper: 'Equivalence Checking of Quantum Circuits by Model Counting, IJCAR 2024, 
 authors: Jingyi Mei, Tim Coopmans, Marcello Bonsangue, Alfons Laarman
 licence: MIT (LICENSE file read 2026-08-18)
 stars: 12
-last_commit: '2026-07-26'
+last_commit: '2026-12-01'
 status: active
 builds: not-attempted
 build_date: '2026-08-19'

@@ -12,7 +12,7 @@ An equivalence checker and simulator for universal quantum circuits based on red
 - **Authors**: Jingyi Mei, Tim Coopmans, Marcello Bonsangue, Alfons Laarman
 - **Licence**: MIT (LICENSE file read 2026-08-18)
 - **Stars**: 12
-- **Last commit**: 2026-07-26
+- **Last commit**: 2026-12-01
 - **Activity**: active
 - **Build result**: not-attempted
 - **Build note**: no recognized build system
