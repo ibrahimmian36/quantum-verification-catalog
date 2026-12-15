@@ -11,8 +11,8 @@ A formalization project on quantum error correction in Lean.
 - **Paper**: unknown
 - **Authors**: Stavan Jain and contributors
 - **Licence**: Apache-2.0 (LICENSE file read 2026-08-18)
-- **Stars**: 54
-- **Last commit**: 2026-12-05
+- **Stars**: 56
+- **Last commit**: 2026-12-09
 - **Activity**: active
 - **Build result**: not-attempted
 - **Discovered via**: github-search

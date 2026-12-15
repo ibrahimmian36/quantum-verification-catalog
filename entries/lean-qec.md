@@ -11,8 +11,8 @@ A Lean 4 formalization of quantum error correction.
 - **Paper**: [arXiv:2605.16523](https://arxiv.org/abs/2605.16523)
 - **Authors**: Mattias Ehatamm, Yi Lee, Xiaodi Wu, Runzhou Tao
 - **Licence**: no LICENSE file found (checked 2026-08-18)
-- **Stars**: 18
-- **Last commit**: 2026-11-17
+- **Stars**: 19
+- **Last commit**: 2026-12-13
 - **Activity**: active
 - **Build result**: not-attempted
 - **Discovered via**: seed-list; github-search

@@ -11,7 +11,7 @@ A small tensor library for working with diagrammatic calculi within Rocq.
 - **Paper**: unknown
 - **Authors**: William Spencer, Ben Caldwell
 - **Licence**: MIT (LICENSE file read 2026-08-18)
-- **Stars**: 3
+- **Stars**: 4
 - **Last commit**: 2026-11-25
 - **Activity**: active
 - **Build result**: not-attempted

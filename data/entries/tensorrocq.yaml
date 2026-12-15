@@ -8,7 +8,7 @@ description: A small tensor library for working with diagrammatic calculi within
 paper: unknown
 authors: William Spencer, Ben Caldwell
 licence: MIT (LICENSE file read 2026-08-18)
-stars: 3
+stars: 4
 last_commit: '2026-11-25'
 status: active
 builds: not-attempted
